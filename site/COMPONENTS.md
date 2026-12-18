@@ -1985,7 +1985,7 @@ groups and exactly three were drawn:
 | Register | Who | Portrait | Why |
 |---|---|---|---|
 | `.ab-leads` (SUPERSEDED by round ten, section 26: the two leads print as the register's first two rows at the register's size) | the two roles the page opens with (Chief Executive Officer, Founder and Chairman) | 112px | the page's own reading order, printed at reading order's scale |
-| `.ab-reg` | the rest of the core team, 16 people, two columns of ruled rows | 64px | a register, not cards: hairline per row, tick at its leading edge, no box and no fill |
+| `.ab-reg` | the rest of the core team, 15 people, two columns of ruled rows | 64px | a register, not cards: hairline per row, tick at its leading edge, no box and no fill |
 | `.ab-adv` | Advisors and network, four stations on one rule | 80px, over the name | the entries carry no role line, so the rhythm changes with the content |
 
 Nobody was regrouped, no role distinction was invented, and every person
