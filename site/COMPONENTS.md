@@ -958,7 +958,7 @@ cannot tell which one they want from two mono labels, so **every closing
 panel that offers a choice carries `.cta-notes`**: a two-column block under
 the button pair with one line per button, the button's own words as the mono
 label. Home, Platform, Solutions, Use cases, Guild, About, Partners, API,
-Insights and the fourteen insight articles all carry it.
+Insights and the fifteen insight articles all carry it.
 
 **Two deliberate exceptions.** `/contact/` is where `Request access` leads,
 so a panel there explaining the button the reader just followed is noise;
