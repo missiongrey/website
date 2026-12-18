@@ -546,6 +546,18 @@ section grid and the cover shrink with it. That clamp is what puts the
 frame's border on the same rails as the hairlines below it and leaves the
 cover equal gutters inside.
 
+### Featured article card
+
+`.ins-card.feat` spans the full row of `.ins-cards` at the head of the grid
+(first used for the CEO's end-of-year letter, 2026-12-18, at his ask to add
+his holiday picture). The picture, `.ins-feat-img`, takes the first column
+and the card text, `.ins-feat-body`, the other two, so the card's edges sit
+on the grid lines below; at 1000px it splits half and half, and at 640px it
+stacks, picture over text. Use a photos-only crop in the card: an image with
+its own typeset words reads as a second headline beside the live title, so
+the words stay live text and the full image stays on the article. The
+picture carries `alt=""` because the card's title names the link.
+
 ### Podcast episode cards
 
 The episodes run on the article grid: `.ins-cards.ep-cards`, three across,

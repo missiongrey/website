@@ -35,13 +35,15 @@
 .art h1{font-size:clamp(30px,3.9vw,46px);line-height:1.1;letter-spacing:-.028em;margin-top:20px}
 .art-meta{margin-top:26px;padding-top:15px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 20px;font:400 10.5px/1.8 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-dim)}
 .art-meta b{color:var(--ink-mute);font-weight:500}
+/* the author's portrait rides the byline; the lead picture is the season's
+   greeting the letter was sent with */
+.art-meta{align-items:center}
+.art-by{display:inline-flex;align-items:center;gap:6px}
+.art-by img{width:28px;height:28px;margin-right:4px;border:1px solid var(--line-2);object-fit:cover}
 .art-dek{margin-top:24px;font:400 var(--fs-lede)/1.62 var(--sans);color:var(--ink)}
 .art-cover{margin-top:clamp(32px,4vw,48px)}
 .art-cover .mat{border:1px solid var(--line);background:var(--bg-1);padding:clamp(10px,1.4vw,18px);display:flex;justify-content:center}
 .art-cover img{max-width:100%;max-height:520px;width:auto;height:auto;border:1px solid var(--line-2)}
-/* source image is a small thumbnail: matted at its own scale rather than
-   upscaled into a soft hero */
-.art-cover.small .mat{max-width:236px;margin-inline:auto}
 .art-cap{margin-top:12px;display:flex;align-items:center;gap:10px;font:500 10.5px/1.5 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim)}
 .art-cap .checker{flex:none}
 /* a printed sheet with its own margins is shown as an object, never inside
@@ -169,12 +171,11 @@
         <a class="art-back" href="/insights/"><svg width="14" height="10" viewBox="0 0 14 10" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M13 5H2M5 1.5L1.5 5 5 8.5"/></svg>Back to insights</a>
         <p class="eyebrow">Strategy</p>
         <h1>The year we came into focus: Our CEO’s perspective on 2026</h1>
-        <p class="art-meta"><span><b>By</b> Lauri Tähtinen</span><span><b>Published</b> <time datetime="2026-12-18">December 18, 2026</time></span><span><b>Category</b> Strategy</span></p>
+        <p class="art-meta"><span class="art-by"><img src="../../../assets/people/lauri-t-htinen.jpg" width="28" height="28" alt=""><b>By</b> Lauri Tähtinen</span><span><b>Published</b> <time datetime="2026-12-18">December 18, 2026</time></span><span><b>Category</b> Strategy</span></p>
       </div>
 
-      <figure class="art-cover reveal small">
-        <div class="mat"><img src="../../../assets/people/lauri-t-htinen.jpg" width="194" height="194" alt="Portrait of Lauri Tähtinen."></div>
-        <figcaption class="art-cap"><span class="checker" aria-hidden="true"></span>Lauri Tähtinen &middot; Chief Executive Officer</figcaption>
+      <figure class="art-cover reveal">
+        <div class="mat"><img src="../../../assets/articles/the-year-we-came-into-focus-our-ceos-perspective-on-2026.jpg" width="1600" height="900" alt="A holiday collage from Mission Grey: a snowy forest by a frozen lake at dusk, waves on a sunny beach, a lit Christmas tree in a city square at night, a red carpet under a lit archway, and a log fire. Beside the photos: Wherever the season finds you. From snowy forests to sunny shores and city lights, happy holidays from all of us, and a bright 2027."></div>
       </figure>
 
       <div class="art-body">
