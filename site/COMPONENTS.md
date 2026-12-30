@@ -164,7 +164,7 @@ inline script writes `UTC hh:mm:ss` every second. Never prefill a time.
 Brand column (logo, one-line description, entity line "Mission Grey, Inc.
 &middot; Delaware, United States"), then Platform / Solutions / Company /
 Contact columns, offices line, legal row with
-"&copy; 2026 Mission Grey. All rights reserved.", Privacy Policy, Terms
+"&copy; 2027 Mission Grey. All rights reserved.", Privacy Policy, Terms
 of Use, and the tag "Built for enterprise decision&#8209;makers".
 
 ### Section scaffold
